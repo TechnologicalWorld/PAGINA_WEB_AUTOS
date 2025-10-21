@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMW Serie 3 - MARLIZ</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/categories-page.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/social-icons.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/car-details.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header  -->
+    <header class="main-header">
+        <div class="container header-container">
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+                <img src="img/logo.png" alt="Car Fast">
+                <span class="logo-text">MAR<span>LIZ</span></span>
+            </a>
+
+            <!-- Navegación Principal -->
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">
+                            <i class="fas fa-home"></i>
+                            <span>Inicio</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="categorias.html" class="nav-link active">
+                            <i class="fas fa-car"></i>
+                            <span>Categorías</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="index.html#featured" class="nav-link">
+                            <i class="fas fa-star"></i>
+                            <span>Destacados</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="index.html#contact" class="nav-link">
+                            <i class="fas fa-phone"></i>
+                            <span>Contacto</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Acciones del Header -->
+            <div class="header-actions">
+                <a href="#" class="cta-button">
+                    <i class="fas fa-file-invoice-dollar"></i>
+                    <span>Solicitar Cotización</span>
+                </a>
+            </div>
+
+            <!-- Menú Mobile -->
+            <button class="mobile-menu-toggle">
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+            </button>
+        </div>
+
+        <!-- Menú Mobile Desplegable -->
+        <div class="mobile-nav">
+            <div class="mobile-nav-content">
+                <button class="mobile-close">
+                    <i class="fas fa-times"></i>
+                </button>
+                <ul class="mobile-nav-list">
+                    <li><a href="index.html" class="mobile-nav-link">
+                        <i class="fas fa-home"></i>Inicio
+                    </a></li>
+                    <li><a href="categorias.html" class="mobile-nav-link active">
+                        <i class="fas fa-car"></i>Categorías
+                    </a></li>
+                    <li><a href="index.html#featured" class="mobile-nav-link">
+                        <i class="fas fa-star"></i>Destacados
+                    </a></li>
+                    <li><a href="index.html#contact" class="mobile-nav-link">
+                        <i class="fas fa-phone"></i>Contacto
+                    </a></li>
+                    <li><a href="tel:+59169803449" class="mobile-nav-link phone">
+                        <i class="fas fa-phone-alt"></i>Llamar Ahora
+                    </a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <section class="breadcrumb-section">
+        <div class="container">
+            <nav class="breadcrumb">
+                <a href="index.html" class="breadcrumb-link">
+                    <i class="fas fa-home"></i>
+                    Inicio
+                </a>
+                <span class="breadcrumb-separator">/</span>
+                <a href="index.html#featured" class="breadcrumb-link">Destacados</a>
+                <span class="breadcrumb-separator">/</span>
+                <span class="breadcrumb-current">BMW Serie 3 2024</span>
+            </nav>
+        </div>
+    </section>
+
+    <section class="car-details">
+        <div class="container">
+            <div class="car-details-container">
+                <!-- Sección Principal de Visualización -->
+                <div class="car-visualization-section">
+                    <div class="visualization-header">
+                        <h1>BMW Serie 3 2024</h1>
+                        <div class="visualization-badge">
+                            <i class="fas fa-star"></i>
+                            <span>Vehículo Premium</span>
+                        </div>
+                    </div>
+
+                    <!-- Navegación de Vistas -->
+                    <div class="view-navigation">
+                        <div class="view-tabs">
+                            <button class="view-tab active" data-view="tour-360">
+                                <i class="fas fa-vr-cardboard"></i>
+                                <span>Tour 360°</span>
+                            </button>
+                            <button class="view-tab" data-view="gallery">
+                                <i class="fas fa-images"></i>
+                                <span>Galería Detallada</span>
+                            </button>
+                            <button class="view-tab" data-view="interior">
+                                <i class="fas fa-couch"></i>
+                                <span>Vista Interior</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Contenedor Principal de Visualización -->
+                    <div class="visualization-container">
+                        <!-- Tour 360° con Video -->
+                        <div class="visualization-content active" id="tour-360-view">
+                            <div class="video-360-experience">
+                                <div class="video-container">
+                                    <video id="main360Video" class="video-360-player" muted loop playsinline>
+                                        <source src="3D_/bmw.mp4" type="video/mp4">
+                                        Tu navegador no soporta el video 360°.
+                                    </video>
+                                    <div class="video-overlay">
+                                        <div class="play-indicator">
+                                            <i class="fas fa-play-circle"></i>
+                                            <span>Haz clic para reproducir</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="video-controls-panel">
+                                    <button class="control-btn" onclick="toggleVideoPlayback()">
+                                        <i class="fas fa-play" id="playPauseIcon"></i>
+                                        <span id="playPauseText">Reproducir</span>
+                                    </button>
+                                    <button class="control-btn" onclick="toggleVideoMute()">
+                                        <i class="fas fa-volume-up" id="muteIcon"></i>
+                                        <span>Sonido</span>
+                                    </button>
+                                    <button class="control-btn" onclick="enterFullscreen()">
+                                        <i class="fas fa-expand"></i>
+                                        <span>Pantalla Completa</span>
+                                    </button>
+                                    <div class="rotation-guide">
+                                        <i class="fas fa-arrows-alt-h"></i>
+                                        <span>Arrastra para rotar vista 360°</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Galería Detallada -->
+                        <div class="visualization-content" id="gallery-view">
+                            <div class="premium-gallery">
+                                <div class="gallery-viewport">
+                                    <img src="img/bmw-exterior-1.jpg" alt="BMW Vista Frontal" class="gallery-main-image" id="mainGalleryImage">
+                                    <div class="gallery-nav">
+                                        <button class="nav-btn prev-btn" onclick="previousImage()">
+                                            <i class="fas fa-chevron-left"></i>
+                                        </button>
+                                        <button class="nav-btn next-btn" onclick="nextImage()">
+                                            <i class="fas fa-chevron-right"></i>
+                                        </button>
+                                    </div>
+                                    <div class="image-counter">
+                                        <span id="currentImage">1</span> / <span id="totalImages">6</span>
+                                    </div>
+                                </div>
+                                <div class="gallery-thumbnails">
+                                    <div class="thumbnail-strip">
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Vista Interior -->
+                        <div class="visualization-content" id="interior-view">
+                            <div class="interior-experience">
+                                <div class="interior-showcase">
+                                    <img src="img/bmw-interior-1.jpg" alt="Interior BMW" class="interior-main-image">
+                                    <div class="interior-features-overlay">
+                                        <div class="feature-hotspot" style="top: 30%; left: 25%;" data-feature="dashboard">
+                                            <div class="hotspot-marker"></div>
+                                            <div class="feature-tooltip">
+                                                <h4>Panel Digital iDrive</h4>
+                                                <p>Pantalla curva de 12.3" con sistema de infoentretenimiento</p>
+                                            </div>
+                                        </div>
+                                        <div class="feature-hotspot" style="top: 60%; left: 50%;" data-feature="seats">
+                                            <div class="hotspot-marker"></div>
+                                            <div class="feature-tooltip">
+                                                <h4>Asientos Deportivos M</h4>
+                                                <p>Cuero Merino con ajuste eléctrico y memoria</p>
+                                            </div>
+                                        </div>
+                                        <div class="feature-hotspot" style="top: 20%; left: 75%;" data-feature="sunroof">
+                                            <div class="hotspot-marker"></div>
+                                            <div class="feature-tooltip">
+                                                <h4>Techo Panorámico</h4>
+                                                <p>Cristal laminado con control eléctrico</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="interior-details-panel">
+                                    <h3>Interior Premium</h3>
+                                    <div class="feature-description" id="featureDescription">
+                                        <p>Explora las características premium del interior haciendo clic en los puntos destacados.</p>
+                                    </div>
+                                    <div class="interior-specs">
+                                        <div class="spec-item">
+                                            <i class="fas fa-ruler-combined"></i>
+                                            <span>Espacio para piernas: 1,100 mm</span>
+                                        </div>
+                                        <div class="spec-item">
+                                            <i class="fas fa-snowflake"></i>
+                                            <span>Climatizador 4 zonas</span>
+                                        </div>
+                                        <div class="spec-item">
+                                            <i class="fas fa-music"></i>
+                                            <span>Sistema de sonido Harman Kardon</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Información de Visualización -->
+                    <div class="visualization-info">
+                        <div class="info-item">
+                            <i class="fas fa-sync-alt"></i>
+                            <span>Vista 360° interactiva</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-expand-arrows-alt"></i>
+                            <span>Zoom hasta 4x</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-mobile-alt"></i>
+                            <span>Compatible con dispositivos táctiles</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Panel de Información del Vehículo -->
+                <div class="vehicle-info-panel">
+                    <div class="panel-header">
+                        <div class="price-display">
+                            <div class="main-price">$45,990</div>
+                            <div class="finance-option">Desde $680/mes</div>
+                        </div>
+                        <div class="availability-badge available">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Disponible</span>
+                        </div>
+                    </div>
+
+                    <div class="specifications-grid">
+                        <div class="spec-card">
+                            <div class="spec-icon">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <div class="spec-info">
+                                <div class="spec-value">300 HP</div>
+                                <div class="spec-label">Potencia Híbrida</div>
+                            </div>
+                        </div>
+                        <div class="spec-card">
+                            <div class="spec-icon">
+                                <i class="fas fa-tachometer-alt"></i>
+                            </div>
+                            <div class="spec-info">
+                                <div class="spec-value">5.8s</div>
+                                <div class="spec-label">0-100 km/h</div>
+                            </div>
+                        </div>
+                        <div class="spec-card">
+                            <div class="spec-icon">
+                                <i class="fas fa-gas-pump"></i>
+                            </div>
+                            <div class="spec-info">
+                                <div class="spec-value">5.8L/100km</div>
+                                <div class="spec-label">Consumo Combinado</div>
+                            </div>
+                        </div>
+                        <div class="spec-card">
+                            <div class="spec-icon">
+                                <i class="fas fa-charging-station"></i>
+                            </div>
+                            <div class="spec-info">
+                                <div class="spec-value">60 km</div>
+                                <div class="spec-label">Autonomía Eléctrica</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="action-buttons-panel">
+                        <button class="action-btn primary" onclick="solicitarCotizacion()">
+                            <div class="btn-content">
+                                <i class="fas fa-file-invoice-dollar"></i>
+                                <div class="btn-text">
+                                    <div class="btn-title">Solicitar Cotización</div>
+                                    <div class="btn-subtitle">Precio personalizado</div>
+                                </div>
+                            </div>
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+
+                        <button class="action-btn secondary" onclick="agendarPrueba()">
+                            <div class="btn-content">
+                                <i class="fas fa-calendar-check"></i>
+                                <div class="btn-text">
+                                    <div class="btn-title">Prueba de Manejo</div>
+                                    <div class="btn-subtitle">Experiencia real</div>
+                                </div>
+                            </div>
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+
+                        <button class="action-btn outline" onclick="contactarEspecialista()">
+                            <div class="btn-content">
+                                <i class="fas fa-headset"></i>
+                                <div class="btn-text">
+                                    <div class="btn-title">Consultar Especialista</div>
+                                    <div class="btn-subtitle">Asesoramiento personal</div>
+                                </div>
+                            </div>
+                        </button>
+                    </div>
+
+                    <div class="quick-features">
+                        <h4>Características Destacadas</h4>
+                        <div class="features-list">
+                            <div class="feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Sistema híbrido enchufable</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Asistente de conducción Pro</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Pantalla curva 12.3"</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Paquete M Sport</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Llantas aleación 19"</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Sistema de sonido premium</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-widget">
+                        <div class="widget-header">
+                            <i class="fas fa-clock"></i>
+                            <span>Disponible ahora</span>
+                        </div>
+                        <p>¿Tienes preguntas sobre este vehículo?</p>
+                        <div class="contact-options">
+                            <a href="https://wa.me/1234567890" class="contact-option whatsapp">
+                                <i class="fab fa-whatsapp"></i>
+                                <span>WhatsApp</span>
+                            </a>
+                            <a href="tel:+1234567890" class="contact-option phone">
+                                <i class="fas fa-phone"></i>
+                                <span>Llamar</span>
+                            </a>
+                            <a href="mailto:asesor@carfast.com" class="contact-option email">
+                                <i class="fas fa-envelope"></i>
+                                <span>Email</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-section animate-fade-in-up">
+                    <h3>Información de Contacto</h3>
+                    <p>
+                        <i class="fas fa-map-marker-alt"></i>
+                        El Alto - La Paz - Bolivia
+                    </p>
+                    <p>
+                        <i class="fas fa-phone"></i>
+                        +591 69803449
+                    </p>
+                    <p>
+                        <i class="fas fa-envelope"></i>
+                        info@carfast.com
+                    </p>
+                    <p>
+                        <i class="fas fa-clock"></i>
+                        Lun - Vie: 9:00 - 19:00
+                    </p>
+                </div>
+                <div class="footer-section animate-fade-in-up">
+                    <h3>Enlaces Rápidos</h3>
+                    <a href="index.html">Inicio</a>
+                    <a href="index.html#featured">Vehículos Destacados</a>
+                    <a href="categorias.html">Categorías</a>
+                    <a href="index.html#contact">Contacto</a>
+                    <a href="#">Financiamiento</a>
+                    <a href="#">Servicio Técnico</a>
+                </div>
+                <div class="footer-section animate-fade-in-up">
+                    <h3>Marcas</h3>
+                    <a href="categorias.html#bmw">BMW</a>
+                    <a href="categorias.html#mercedes">Mercedes-Benz</a>
+                    <a href="categorias.html#audi">Audi</a>
+                    <a href="categorias.html#toyota">Toyota</a>
+                    <a href="categorias.html#honda">Honda</a>
+                    <a href="categorias.html">Ver Todas</a>
+                </div>
+                <div class="footer-section animate-fade-in-up">
+                    <h3>Síguenos</h3>
+                    <p>Mantente conectado con nosotros en redes sociales</p>
+                    <div class="social-icons">
+                        <a href="#" title="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" title="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" title="TikTok">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Car Fast. Todos los derechos reservados. | 
+                   <a href="#">Política de Privacidad</a> | 
+                   <a href="#">Términos y Condiciones</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/header.js"></script>
+    <script src="js/car-details.js"></script>
+</body>
+</html>

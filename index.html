@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Fast - Tu próximo auto está aquí</title>
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/hero.css">
+    <link rel="stylesheet" href="css/featured.css">
+    <link rel="stylesheet" href="css/categorias.css">
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/social-icons.css">
+    <link rel="stylesheet" href="css/animations.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <img src="img/logo.png" alt="Car Fast">
+                <span class="logo-text">MAR<span>LIZ</span></span>
+            </a>
+
+            <!-- Navegación Principal -->
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link active">
+                            <i class="fas fa-home"></i>
+                            <span>Inicio</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="categorias.html" class="nav-link">
+                            <i class="fas fa-car"></i>
+                            <span>Categorías</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#featured" class="nav-link">
+                            <i class="fas fa-star"></i>
+                            <span>Destacados</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">
+                            <i class="fas fa-phone"></i>
+                            <span>Contacto</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="https://wa.me/+59169803449" class="cta-button">
+                    <i class="fas fa-file-invoice-dollar"></i>
+                    <span>Solicitar Cotización</span>
+                </a>
+            </div>
+
+            <!-- Menú Mobile -->
+            <button class="mobile-menu-toggle">
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+            </button>
+        </div>
+
+        <!-- Menú Mobile Desplegable -->
+        <div class="mobile-nav">
+            <div class="mobile-nav-content">
+                <button class="mobile-close">
+                    <i class="fas fa-times"></i>
+                </button>
+                <ul class="mobile-nav-list">
+                    <li><a href="index.html" class="mobile-nav-link active">
+                        <i class="fas fa-home"></i>Inicio
+                    </a></li>
+                    <li><a href="categorias.html" class="mobile-nav-link">
+                        <i class="fas fa-car"></i>Categorías
+                    </a></li>
+                    <li><a href="#featured" class="mobile-nav-link">
+                        <i class="fas fa-star"></i>Destacados
+                    </a></li>
+                    <li><a href="#contact" class="mobile-nav-link">
+                        <i class="fas fa-phone"></i>Contacto
+                    </a></li>
+                    <li><a href="tel:++59169803449" class="mobile-nav-link phone">
+                        <i class="fas fa-phone-alt"></i>Llamar Ahora
+                    </a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="img/video1.mp4" type="video/mp4">
+            Tu navegador no soporta video HTML5.
+        </video>
+
+        <div class="container hero-content">
+            <h1 class="animate-fade-in-up">Tu próximo auto está aquí</h1>
+            <p class="animate-fade-in-up">Descubre la excelencia automotriz con nuestra selección premium de vehículos nuevos y seminuevos</p>
+            <a href="#featured" class="hero-button animate-fade-in-up">
+                <i class="fas fa-arrow-right"></i>
+                <span>Explorar Catálogo</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Cars -->
+    <section class="featured" id="featured">
+        <div class="container">
+            <h2 class="section-title animate-fade-in-up">Vehículos Destacados</h2>
+            <div class="cars-grid stagger-animate">
+                <!-- Car 1 -->
+                <div class="car-card">
+                    <div class="car-badge">Nuevo</div>
+                    <div class="car-image">
+                        <img src="img/bmw-serie3.jpg" alt="BMW Serie 3">
+                    </div>
+                    <div class="car-info">
+                        <h3>BMW Serie 3 2024</h3>
+                        <div class="car-specs">
+                            <span>
+                                <i class="fas fa-calendar"></i>
+                                2024
+                            </span>
+                            <span>
+                                <i class="fas fa-bolt"></i>
+                                Híbrido
+                            </span>
+                            <span>
+                                <i class="fas fa-cog"></i>
+                                Automático
+                            </span>
+                        </div>
+                        <div class="car-price">$45,990</div>
+                        <a href="BMW_3D.html" class="car-button">
+                            <i class="fas fa-search"></i>
+                            Ver Detalles
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Car 2 -->
+                <div class="car-card">
+                    <div class="car-badge">Oferta</div>
+                    <div class="car-image">
+                        <img src="img/audi-q5.jpg" alt="Audi Q5">
+                    </div>
+                    <div class="car-info">
+                        <h3>Audi Q5 Premium</h3>
+                        <div class="car-specs">
+                            <span>
+                                <i class="fas fa-calendar"></i>
+                                2023
+                            </span>
+                            <span>
+                                <i class="fas fa-gas-pump"></i>
+                                Gasolina
+                            </span>
+                            <span>
+                                <i class="fas fa-cog"></i>
+                                Automático
+                            </span>
+                        </div>
+                        <div class="car-price">$39,500</div>
+                        <a href="#" class="car-button">
+                            <i class="fas fa-search"></i>
+                            Ver Detalles
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Car 3 -->
+                <div class="car-card">
+                    <div class="car-badge">Ecológico</div>
+                    <div class="car-image">
+                        <img src="img/tesla-model3.jpg" alt="Tesla Model 3">
+                    </div>
+                    <div class="car-info">
+                        <h3>Tesla Model 3</h3>
+                        <div class="car-specs">
+                            <span>
+                                <i class="fas fa-calendar"></i>
+                                2024
+                            </span>
+                            <span>
+                                <i class="fas fa-charging-station"></i>
+                                Eléctrico
+                            </span>
+                            <span>
+                                <i class="fas fa-cog"></i>
+                                Automático
+                            </span>
+                        </div>
+                        <div class="car-price">$42,750</div>
+                        <a href="detalle3D.html" class="car-button">
+                            <i class="fas fa-search"></i>
+                            Ver Detalles
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--  Categories Section -->
+    <section class="categories-enhanced" id="categories">
+        <div class="container">
+            <div class="categories-header">
+                <h2 class="section-title animate-fade-in-up">Marcas Exclusivas</h2>
+                <div class="categories-subtitle animate-fade-in-up">
+                    <p>Descubre nuestra selección premium de las mejores marcas automotrices</p>
+                </div>
+            </div>
+
+            <div class="categories-grid-enhanced stagger-animate">
+                <!-- BMW -->
+                <div class="category-card-enhanced" data-brand="bmw">
+                    <div class="category-card-inner">
+                        <div class="category-header">
+                            <div class="category-icon-wrapper">
+                                <i class="fab fa-bmw"></i>
+                            </div>
+                            <div class="category-stats">
+                                <span class="car-count">12 vehículos</span>
+                                <span class="starting-price">Desde $35,900</span>
+                            </div>
+                        </div>
+                        <div class="category-content">
+                            <h3>BMW</h3>
+                            <p>Lujo alemán y máximo rendimiento con tecnología de vanguardia</p>
+                            <ul class="category-features">
+                                <li><i class="fas fa-check"></i> Alta performance</li>
+                                <li><i class="fas fa-check"></i> Diseño premium</li>
+                                <li><i class="fas fa-check"></i> Tecnología avanzada</li>
+                            </ul>
+                        </div>
+                        <div class="category-footer">
+                            <a href="categorias.html#bmw" class="category-link">
+                                <span>Explorar BMW</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="category-hover-effect"></div>
+                </div>
+
+                <!-- Mercedes-Benz -->
+                <div class="category-card-enhanced" data-brand="mercedes">
+                    <div class="category-card-inner">
+                        <div class="category-header">
+                            <div class="category-icon-wrapper">
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="category-stats">
+                                <span class="car-count">10 vehículos</span>
+                                <span class="starting-price">Desde $42,500</span>
+                            </div>
+                        </div>
+                        <div class="category-content">
+                            <h3>Mercedes-Benz</h3>
+                            <p>Elegancia incomparable y confort excepcional en cada modelo</p>
+                            <ul class="category-features">
+                                <li><i class="fas fa-check"></i> Lujo supremo</li>
+                                <li><i class="fas fa-check"></i> Confort premium</li>
+                                <li><i class="fas fa-check"></i> Seguridad avanzada</li>
+                            </ul>
+                        </div>
+                        <div class="category-footer">
+                            <a href="categorias.html#mercedes" class="category-link">
+                                <span>Explorar Mercedes</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="category-hover-effect"></div>
+                </div>
+
+                <!-- Audi -->
+                <div class="category-card-enhanced" data-brand="audi">
+                    <div class="category-card-inner">
+                        <div class="category-header">
+                            <div class="category-icon-wrapper">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <div class="category-stats">
+                                <span class="car-count">8 vehículos</span>
+                                <span class="starting-price">Desde $38,900</span>
+                            </div>
+                        </div>
+                        <div class="category-content">
+                            <h3>Audi</h3>
+                            <p>Innovación tecnológica y diseño vanguardista alemán</p>
+                            <ul class="category-features">
+                                <li><i class="fas fa-check"></i> Quattro tracción</li>
+                                <li><i class="fas fa-check"></i> Virtual Cockpit</li>
+                                <li><i class="fas fa-check"></i> Diseño deportivo</li>
+                            </ul>
+                        </div>
+                        <div class="category-footer">
+                            <a href="categorias.html#audi" class="category-link">
+                                <span>Explorar Audi</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="category-hover-effect"></div>
+                </div>
+
+                <!-- Toyota -->
+                <div class="category-card-enhanced" data-brand="toyota">
+                    <div class="category-card-inner">
+                        <div class="category-header">
+                            <div class="category-icon-wrapper">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <div class="category-stats">
+                                <span class="car-count">15 vehículos</span>
+                                <span class="starting-price">Desde $22,900</span>
+                            </div>
+                        </div>
+                        <div class="category-content">
+                            <h3>Toyota</h3>
+                            <p>Confiabilidad legendaria y eficiencia probada en todo terreno</p>
+                            <ul class="category-features">
+                                <li><i class="fas fa-check"></i> Híbridos eficientes</li>
+                                <li><i class="fas fa-check"></i> Durabilidad comprobada</li>
+                                <li><i class="fas fa-check"></i> Bajo mantenimiento</li>
+                            </ul>
+                        </div>
+                        <div class="category-footer">
+                            <a href="categorias.html#toyota" class="category-link">
+                                <span>Explorar Toyota</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="category-hover-effect"></div>
+                </div>
+
+                <!-- Honda -->
+                <div class="category-card-enhanced" data-brand="honda">
+                    <div class="category-card-inner">
+                        <div class="category-header">
+                            <div class="category-icon-wrapper">
+                                <i class="fas fa-cog"></i>
+                            </div>
+                            <div class="category-stats">
+                                <span class="car-count">12 vehículos</span>
+                                <span class="starting-price">Desde $24,500</span>
+                            </div>
+                        </div>
+                        <div class="category-content">
+                            <h3>Honda</h3>
+                            <p>Ingeniería japonesa de precisión y eficiencia excepcional</p>
+                            <ul class="category-features">
+                                <li><i class="fas fa-check"></i> Motores VTEC</li>
+                                <li><i class="fas fa-check"></i> Calidad premium</li>
+                                <li><i class="fas fa-check"></i> Alto valor de reventa</li>
+                            </ul>
+                        </div>
+                        <div class="category-footer">
+                            <a href="categorias.html#honda" class="category-link">
+                                <span>Explorar Honda</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="category-hover-effect"></div>
+                </div>
+
+                <!-- Tesla -->
+                <div class="category-card-enhanced" data-brand="tesla">
+                    <div class="category-card-inner">
+                        <div class="category-header">
+                            <div class="category-icon-wrapper">
+                                <i class="fas fa-charging-station"></i>
+                            </div>
+                            <div class="category-stats">
+                                <span class="car-count">6 vehículos</span>
+                                <span class="starting-price">Desde $42,900</span>
+                            </div>
+                        </div>
+                        <div class="category-content">
+                            <h3>Tesla</h3>
+                            <p>Movilidad eléctrica de vanguardia y autonomía revolucionaria</p>
+                            <ul class="category-features">
+                                <li><i class="fas fa-check"></i> Cero emisiones</li>
+                                <li><i class="fas fa-check"></i> Autopilot</li>
+                                <li><i class="fas fa-check"></i> Supercarga rápida</li>
+                            </ul>
+                        </div>
+                        <div class="category-footer">
+                            <a href="categorias.html#tesla" class="category-link">
+                                <span>Explorar Tesla</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="category-hover-effect"></div>
+                </div>
+            </div>
+
+            <div class="categories-actions animate-fade-in-up">
+                <div class="action-buttons">
+                    <a href="categorias.html" class="cta-button-primary">
+                        <i class="fas fa-grid"></i>
+                        <span>Ver Todas las Marcas</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="cta-button-secondary">
+                        <i class="fas fa-headset"></i>
+                        <span>Asesoramiento Personalizado</span>
+                    </a>
+                </div>
+                <div class="categories-cta">
+                    <p>¿No encuentras lo que buscas?</p>
+                    <a href="#contact" class="cta-link">
+                        <span>Solicita un vehículo especial</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title animate-fade-in-up">Contáctanos</h2>
+            <div class="contact-container">
+                <div class="contact-form animate-fade-in-left">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nombre completo</label>
+                            <input type="text" id="name" name="name" required placeholder="Ingresa tu nombre completo">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Correo electrónico</label>
+                            <input type="email" id="email" name="email" required placeholder="tu@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Teléfono</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+1 (234) 567-890">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mensaje</label>
+                            <textarea id="message" name="message" required placeholder="Cuéntanos en qué podemos ayudarte..."></textarea>
+                        </div>
+                        <button type="submit" class="submit-button">
+                            <i class="fas fa-paper-plane"></i>
+                            Enviar Consulta
+                        </button>
+                    </form>
+                </div>
+                <div class="map-container animate-fade-in-right">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3346.8216675424096!2d-68.18757115454274!3d-16.547840630256065!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x915edf274fa7f839%3A0x589d15c5de3df558!2zQ29yYXrDs24gZGUgSmVzw7pzLCBFbCBBbHRv!5e1!3m2!1ses!2sbo!4v1760714748685!5m2!1ses!2sbo" 
+                            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-section animate-fade-in-up">
+                    <h3>Información de Contacto</h3>
+                    <p>
+                        <i class="fas fa-map-marker-alt"></i>
+                        El Alto - La Paz - Bolivia
+                    </p>
+                    <p>
+                        <i class="fas fa-phone"></i>
+                        +591 69803449
+                    </p>
+                    <p>
+                        <i class="fas fa-envelope"></i>
+                        info@carfast.com
+                    </p>
+                    <p>
+                        <i class="fas fa-clock"></i>
+                        Lun - Vie: 9:00 - 19:00
+                    </p>
+                </div>
+                <div class="footer-section animate-fade-in-up">
+                    <h3>Enlaces Rápidos</h3>
+                    <a href="index.html">Inicio</a>
+                    <a href="#featured">Vehículos Destacados</a>
+                    <a href="categorias.html">Categorías</a>
+                    <a href="#contact">Contacto</a>
+                    <a href="#">Financiamiento</a>
+                    <a href="#">Servicio Técnico</a>
+                </div>
+                <div class="footer-section animate-fade-in-up">
+                    <h3>Marcas</h3>
+                    <a href="categorias.html#bmw">BMW</a>
+                    <a href="categorias.html#mercedes">Mercedes-Benz</a>
+                    <a href="categorias.html#audi">Audi</a>
+                    <a href="categorias.html#toyota">Toyota</a>
+                    <a href="categorias.html#honda">Honda</a>
+                    <a href="categorias.html">Ver Todas</a>
+                </div>
+                <div class="footer-section animate-fade-in-up">
+                    <h3>Síguenos</h3>
+                    <p>Mantente conectado con nosotros en redes sociales</p>
+                    <div class="social-icons">
+                        <a href="#" title="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" title="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" title="TikTok">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Car Fast. Todos los derechos reservados. | 
+                   <a href="#">Política de Privacidad</a> | 
+                   <a href="#">Términos y Condiciones</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Iconos de Redes Sociales Flotantes -->
+    <div class="social-floating">
+        <a href="https://wa.me/+59169803449" class="social-icon whatsapp" target="_blank" data-tooltip="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="https://facebook.com/carfast" class="social-icon facebook" target="_blank" data-tooltip="Facebook">
+            <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https://tiktok.com/@carfast" class="social-icon tiktok" target="_blank" data-tooltip="TikTok">
+            <i class="fab fa-tiktok"></i>
+        </a>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/header.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

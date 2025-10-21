@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categorías - MARLIZ</title>
+    
+    <!-- CSS Separados -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/categories-page.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/social-icons.css">
+    <link rel="stylesheet" href="css/animations.css">
+    
+    <!-- Fuentes e Íconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header  -->
+    <header class="main-header">
+        <div class="container header-container">
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+                <img src="img/logo.png" alt="Car Fast">
+                <span class="logo-text">MAR<span>LIZ</span></span>
+            </a>
+
+            <!-- Navegación Principal -->
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">
+                            <i class="fas fa-home"></i>
+                            <span>Inicio</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="categorias.html" class="nav-link active">
+                            <i class="fas fa-car"></i>
+                            <span>Categorías</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="index.html#featured" class="nav-link">
+                            <i class="fas fa-star"></i>
+                            <span>Destacados</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="index.html#contact" class="nav-link">
+                            <i class="fas fa-phone"></i>
+                            <span>Contacto</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Acciones del Header -->
+            <div class="header-actions">
+                <a href="#" class="cta-button">
+                    <i class="fas fa-file-invoice-dollar"></i>
+                    <span>Solicitar Cotización</span>
+                </a>
+            </div>
+
+            <!-- Menú Mobile -->
+            <button class="mobile-menu-toggle">
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+            </button>
+        </div>
+
+        <!-- Menú Mobile Desplegable -->
+        <div class="mobile-nav">
+            <div class="mobile-nav-content">
+                <button class="mobile-close">
+                    <i class="fas fa-times"></i>
+                </button>
+                <ul class="mobile-nav-list">
+                    <li><a href="index.html" class="mobile-nav-link">
+                        <i class="fas fa-home"></i>Inicio
+                    </a></li>
+                    <li><a href="categorias.html" class="mobile-nav-link active">
+                        <i class="fas fa-car"></i>Categorías
+                    </a></li>
+                        <li><a href="index.html#featured" class="mobile-nav-link">
+                        <i class="fas fa-star"></i>Destacados
+                    </a></li>
+                    <li><a href="index.html#contact" class="mobile-nav-link">
+                        <i class="fas fa-phone"></i>Contacto
+                    </a></li>
+                    <li><a href="tel:+59169803449" class="mobile-nav-link phone">
+                        <i class="fas fa-phone-alt"></i>Llamar Ahora
+                    </a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <section class="breadcrumb-section">
+        <div class="container">
+            <nav class="breadcrumb">
+                <a href="index.html" class="breadcrumb-link">
+                    <i class="fas fa-home"></i>
+                    Inicio
+                </a>
+                <span class="breadcrumb-separator">/</span>
+                <span class="breadcrumb-current">Categorías</span>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Categorías Section -->
+    <section class="categories-page">
+        <div class="container">
+            <h1 class="page-title animate-fade-in-up">Nuestras Marcas</h1>
+            <div class="page-intro animate-fade-in-up">
+                <p>Explora nuestra exclusiva selección de vehículos organizados por las mejores marcas del mercado automotriz</p>
+            </div>
+            
+            <!-- Filtros por Marca -->
+            <div class="filter-section animate-fade-in-up">
+                <h2 class="filter-title">Filtrar por Marca</h2>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">
+                        <i class="fas fa-th"></i>
+                        Todas las Marcas
+                    </button>
+                    <button class="filter-btn" data-filter="bmw">
+                        <i class="fas fa-car"></i>
+                        BMW
+                    </button>
+                    <button class="filter-btn" data-filter="mercedes">
+                        <i class="fas fa-star"></i>
+                        Mercedes-Benz
+                    </button>
+                    <button class="filter-btn" data-filter="audi">
+                        <i class="fas fa-bolt"></i>
+                        Audi
+                    </button>
+                    <button class="filter-btn" data-filter="toyota">
+                        <i class="fas fa-leaf"></i>
+                        Toyota
+                    </button>
+                    <button class="filter-btn" data-filter="honda">
+                        <i class="fas fa-cog"></i>
+                        Honda
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Grid de Autos por Marca -->
+            <div class="cars-by-category">
+                <div class="category-section" id="bmw" data-category="bmw">
+                    <div class="category-header">
+                        <div class="category-brand">
+                            <div class="brand-logo">
+                                <i class="fab fa-bmw"></i>
+                            </div>
+                            <div class="brand-info">
+                                <h2 class="brand-title">BMW</h2>
+                                <p class="brand-description">Lujo alemán y máximo rendimiento</p>
+                            </div>
+                        </div>
+                        <span class="car-count">3 vehículos disponibles</span>
+                    </div>
+                    
+                    <div class="cars-grid">
+                        <div class="car-card">
+                            <div class="car-badge">Nuevo</div>
+                            <div class="car-image">
+                                <img src="img/bmw-serie3.jpg" alt="BMW Serie 3">
+                            </div>
+                            <div class="car-info">
+                                <h3>BMW Serie 3 2024</h3>
+                                <div class="car-specs">
+                                    <span>
+                                        <i class="fas fa-calendar"></i>
+                                        2024
+                                    </span>
+                                    <span>
+                                        <i class="fas fa-bolt"></i>
+                                        Híbrido
+                                    </span>
+                                    <span>
+                                        <i class="fas fa-cog"></i>
+                                        Automático
+                                    </span>
+                                </div>
+                                <div class="car-features">
+                                    <span><i class="fas fa-tachometer-alt"></i> 250 km/h</span>
+                                    <span><i class="fas fa-gas-pump"></i> 5.8L/100km</span>
+                                </div>
+                                <div class="car-price">$45,990</div>
+                                <div class="car-actions">
+                                    <a href="#" class="car-button primary">
+                                        <i class="fas fa-search"></i>
+                                        Ver Detalles
+                                    </a>
+                                    <a href="#" class="car-button secondary">
+                                        <i class="fas fa-file-invoice-dollar"></i>
+                                        Cotizar
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="car-card">
+                            <div class="car-badge">Premium</div>
+                            <div class="car-image">
+                                <img src="img/bmw-5.jpg" alt="BMW X5">
+                            </div>
+                            <div class="car-info">
+                                <h3>BMW X5 xDrive40i</h3>
+                                <div class="car-specs">
+                                    <span>
+                                        <i class="fas fa-calendar"></i>
+                                        2023
+                                    </span>
+                                    <span>
+                                        <i class="fas fa-gas-pump"></i>
+                                        Gasolina
+                                    </span>
+                                    <span>
+                                        <i class="fas fa-cog"></i>
+                                        Automático
+                                    </span>
+                                </div>
+                                <div class="car-features">
+                                    <span><i class="fas fa-tachometer-alt"></i> 230 km/h</span>
+                                    <span><i class="fas fa-gas-pump"></i> 8.9L/100km</span>
+                                </div>
+                                <div class="car-price">$62,500</div>
+                                <div class="car-actions">
+                                    <a href="#" class="car-button primary">
+                                        <i class="fas fa-search"></i>
+                                        Ver Detalles
+                                    </a>
+                                    <a href="#" class="car-button secondary">
+                                        <i class="fas fa-file-invoice-dollar"></i>
+                                        Cotizar
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="car-card">
+                            <div class="car-badge">Ecológico</div>
+                            <div class="car-image">
+                                <img src="img/bmw-i4.jpg" alt="BMW i4">
+                            </div>
+                            <div class="car-info">
+                                <h3>BMW i4 eDrive40</h3>
+                                <div class="car-specs">
+                                    <span>
+                                        <i class="fas fa-calendar"></i>
+                                        2024
+                                    </span>
+                                    <span>
+                                        <i class="fas fa-charging-station"></i>
+                                        Eléctrico
+                                    </span>
+                                    <span>
+                                        <i class="fas fa-cog"></i>
+                                        Automático
+                                    </span>
+                                </div>
+                                <div class="car-features">
+                                    <span><i class="fas fa-tachometer-alt"></i> 190 km/h</span>
+                                    <span><i class="fas fa-bolt"></i> 483 km autonomía</span>
+                                </div>
+                                <div class="car-price">$55,800</div>
+                                <div class="car-actions">
+                                    <a href="#" class="car-button primary">
+                                        <i class="fas fa-search"></i>
+                                        Ver Detalles
+                                    </a>
+                                    <a href="#" class="car-button secondary">
+                                        <i class="fas fa-file-invoice-dollar"></i>
+                                        Cotizar
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+     
+                <div class="category-section" id="mercedes" data-category="mercedes">
+                    <div class="category-header">
+                        <div class="category-brand">
+                            <div class="brand-logo">
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="brand-info">
+                                <h2 class="brand-title">Mercedes-Benz</h2>
+                                <p class="brand-description">Elegancia y confort incomparables</p>
+                            </div>
+                        </div>
+                        <span class="car-count">3 vehículos disponibles</span>
+                    </div>
+                    
+                    <div class="cars-grid">
+                        <div class="car-card">
+                            <div class="car-badge">Lujo</div>
+                            <div class="car-image">
+                                <img src="img/mercedes-clase-c.jpg" alt="Mercedes Clase C">
+                            </div>
+                            <div class="car-info">
+                                <h3>Mercedes Clase C 300</h3>
+                                <div class="car-specs">
+                                    <span>
+                                        <i class="fas fa-calendar"></i>
+                                        2024
+                                    </span>
+                                    <span>
+                                        <i class="fas fa-bolt"></i>
+                                        Híbrido
+                                    </span>
+                                    <span>
+                                        <i class="fas fa-cog"></i>
+                                        Automático
+                                    </span>
+                                </div>
+                                <div class="car-features">
+                                    <span><i class="fas fa-tachometer-alt"></i> 250 km/h</span>
+                                    <span><i class="fas fa-gas-pump"></i> 6.1L/100km</span>
+                                </div>
+                                <div class="car-price">$48,750</div>
+                                <div class="car-actions">
+                                    <a href="#" class="car-button primary">
+                                        <i class="fas fa-search"></i>
+                                        Ver Detalles
+                                    </a>
+                                    <a href="#" class="car-button secondary">
+                                        <i class="fas fa-file-invoice-dollar"></i>
+                                        Cotizar
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="car-card">
+                            <div class="car-badge">SUV Premium</div>
+                            <div class="car-image">
+                                <img src="img/mercedes-gle.jpg" alt="Mercedes GLE">
+                            </div>
+                            <div class="car-info">
+                                <h3>Mercedes GLE 450</h3>
+                                <div class="car-specs">
+                                    <span>
+                                        <i class="fas fa-calendar"></i>
+                                        2023
+                                    </span>
+                                    <span>
+                                        <i class="fas fa-gas-pump"></i>
+                                        Gasolina
+                                    </span>
+                                    <span>
+                                        <i class="fas fa-cog"></i>
+                                        Automático
+                                    </span>
+                                </div>
+                                <div class="car-features">
+                                    <span><i class="fas fa-tachometer-alt"></i> 240 km/h</span>
+                                    <span><i class="fas fa-gas-pump"></i> 9.8L/100km</span>
+                                </div>
+                                <div class="car-price">$68,900</div>
+                                <div class="car-actions">
+                                    <a href="#" class="car-button primary">
+                                        <i class="fas fa-search"></i>
+                                        Ver Detalles
+                                    </a>
+                                    <a href="#" class="car-button secondary">
+                                        <i class="fas fa-file-invoice-dollar"></i>
+                                        Cotizar
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="car-card">
+                            <div class="car-badge">Eléctrico</div>
+                            <div class="car-image">
+                                <img src="img/mercedes-clase-c.jpg" alt="Mercedes EQC">
+                            </div>
+                            <div class="car-info">
+                                <h3>Mercedes EQC 400</h3>
+                                <div class="car-specs">
+                                    <span>
+                                        <i class="fas fa-calendar"></i>
+                                        2024
+                                    </span>
+                                    <span>
+                                        <i class="fas fa-charging-station"></i>
+                                        Eléctrico
+                                    </span>
+                                    <span>
+                                        <i class="fas fa-cog"></i>
+                                        Automático
+                                    </span>
+                                </div>
+                                <div class="car-features">
+                                    <span><i class="fas fa-tachometer-alt"></i> 180 km/h</span>
+                                    <span><i class="fas fa-bolt"></i> 417 km autonomía</span>
+                                </div>
+                                <div class="car-price">$72,300</div>
+                                <div class="car-actions">
+                                    <a href="#" class="car-button primary">
+                                        <i class="fas fa-search"></i>
+                                        Ver Detalles
+                                    </a>
+                                    <a href="#" class="car-button secondary">
+                                        <i class="fas fa-file-invoice-dollar"></i>
+                                        Cotizar
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="category-section" id="audi" data-category="audi">
+                    <div class="category-header">
+                        <div class="category-brand">
+                            <div class="brand-logo">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <div class="brand-info">
+                                <h2 class="brand-title">Audi</h2>
+                                <p class="brand-description">Tecnología e innovación alemana</p>
+                            </div>
+                        </div>
+                        <span class="car-count">3 vehículos disponibles</span>
+                    </div>
+                    
+                    <div class="cars-grid">
+                        <div class="car-card">
+                            <div class="car-badge">Deportivo</div>
+                            <div class="car-image">
+                                <img src="img/audi-a4.jpg" alt="Audi A4">
+                            </div>
+                            <div class="car-info">
+                                <h3>Audi A4 Premium</h3>
+                                <div class="car-specs">
+                                    <span>
+                                        <i class="fas fa-calendar"></i>
+                                        2024
+                                    </span>
+                                    <span>
+                                        <i class="fas fa-gas-pump"></i>
+                                        Gasolina
+                                    </span>
+                                    <span>
+                                        <i class="fas fa-cog"></i>
+                                        Automático
+                                    </span>
+                                </div>
+                                <div class="car-features">
+                                    <span><i class="fas fa-tachometer-alt"></i> 240 km/h</span>
+                                    <span><i class="fas fa-gas-pump"></i> 6.3L/100km</span>
+                                </div>
+                                <div class="car-price">$42,500</div>
+                                <div class="car-actions">
+                                    <a href="#" class="car-button primary">
+                                        <i class="fas fa-search"></i>
+                                        Ver Detalles
+                                    </a>
+                                    <a href="#" class="car-button secondary">
+                                        <i class="fas fa-file-invoice-dollar"></i>
+                                        Cotizar
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="car-card">
+                            <div class="car-badge">SUV</div>
+                            <div class="car-image">
+                                <img src="img/audi-q5.jpg" alt="Audi Q5">
+                            </div>
+                            <div class="car-info">
+                                <h3>Audi Q5 Sportback</h3>
+                                <div class="car-specs">
+                                    <span>
+                                        <i class="fas fa-calendar"></i>
+                                        2023
+                                    </span>
+                                    <span>
+                                        <i class="fas fa-bolt"></i>
+                                        Híbrido
+                                    </span>
+                                    <span>
+                                        <i class="fas fa-cog"></i>
+                                        Automático
+                                    </span>
+                                </div>
+                                <div class="car-features">
+                                    <span><i class="fas fa-tachometer-alt"></i> 230 km/h</span>
+                                    <span><i class="fas fa-gas-pump"></i> 7.2L/100km</span>
+                                </div>
+                                <div class="car-price">$49,800</div>
+                                <div class="car-actions">
+                                    <a href="#" class="car-button primary">
+                                        <i class="fas fa-search"></i>
+                                        Ver Detalles
+                                    </a>
+                                    <a href="#" class="car-button secondary">
+                                        <i class="fas fa-file-invoice-dollar"></i>
+                                        Cotizar
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="car-card">
+                            <div class="car-badge">Eléctrico</div>
+                            <div class="car-image">
+                                <img src="img/audi-e-tron.jpg" alt="Audi e-tron">
+                            </div>
+                            <div class="car-info">
+                                <h3>Audi e-tron GT</h3>
+                                <div class="car-specs">
+                                    <span>
+                                        <i class="fas fa-calendar"></i>
+                                        2024
+                                    </span>
+                                    <span>
+                                        <i class="fas fa-charging-station"></i>
+                                        Eléctrico
+                                    </span>
+                                    <span>
+                                        <i class="fas fa-cog"></i>
+                                        Automático
+                                    </span>
+                                </div>
+                                <div class="car-features">
+                                    <span><i class="fas fa-tachometer-alt"></i> 245 km/h</span>
+                                    <span><i class="fas fa-bolt"></i> 487 km autonomía</span>
+                                </div>
+                                <div class="car-price">$65,900</div>
+                                <div class="car-actions">
+                                    <a href="#" class="car-button primary">
+                                        <i class="fas fa-search"></i>
+                                        Ver Detalles
+                                    </a>
+                                    <a href="#" class="car-button secondary">
+                                        <i class="fas fa-file-invoice-dollar"></i>
+                                        Cotizar
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="category-section" id="toyota" data-category="toyota">
+                    <div class="category-header">
+                        <div class="category-brand">
+                            <div class="brand-logo">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <div class="brand-info">
+                                <h2 class="brand-title">Toyota</h2>
+                                <p class="brand-description">Confiabilidad y eficiencia probada</p>
+                            </div>
+                        </div>
+                        <span class="car-count">3 vehículos disponibles</span>
+                    </div>
+                    
+                    <div class="cars-grid">
+                        <div class="car-card">
+                            <div class="car-badge">Híbrido</div>
+                            <div class="car-image">
+                                <img src="img/toyota-camry.jpg" alt="Toyota Camry">
+                            </div>
+                            <div class="car-info">
+                                <h3>Toyota Camry Hybrid</h3>
+                                <div class="car-specs">
+                                    <span>
+                                        <i class="fas fa-calendar"></i>
+                                        2024
+                                    </span>
+                                    <span>
+                                        <i class="fas fa-bolt"></i>
+                                        Híbrido
+                                    </span>
+                                    <span>
+                                        <i class="fas fa-cog"></i>
+                                        Automático
+                                    </span>
+                                </div>
+                                <div class="car-features">
+                                    <span><i class="fas fa-tachometer-alt"></i> 180 km/h</span>
+                                    <span><i class="fas fa-gas-pump"></i> 4.5L/100km</span>
+                                </div>
+                                <div class="car-price">$28,900</div>
+                                <div class="car-actions">
+                                    <a href="#" class="car-button primary">
+                                        <i class="fas fa-search"></i>
+                                        Ver Detalles
+                                    </a>
+                                    <a href="#" class="car-button secondary">
+                                        <i class="fas fa-file-invoice-dollar"></i>
+                                        Cotizar
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="car-card">
+                            <div class="car-badge">SUV</div>
+                            <div class="car-image">
+                                <img src="img/toyota-rav4.jpg" alt="Toyota RAV4">
+                            </div>
+                            <div class="car-info">
+                                <h3>Toyota RAV4 Hybrid</h3>
+                                <div class="car-specs">
+                                    <span>
+                                        <i class="fas fa-calendar"></i>
+                                        2024
+                                    </span>
+                                    <span>
+                                        <i class="fas fa-bolt"></i>
+                                        Híbrido
+                                    </span>
+                                    <span>
+                                        <i class="fas fa-cog"></i>
+                                        Automático
+                                    </span>
+                                </div>
+                                <div class="car-features">
+                                    <span><i class="fas fa-tachometer-alt"></i> 180 km/h</span>
+                                    <span><i class="fas fa-gas-pump"></i> 5.8L/100km</span>
+                                </div>
+                                <div class="car-price">$32,500</div>
+                                <div class="car-actions">
+                                    <a href="#" class="car-button primary">
+                                        <i class="fas fa-search"></i>
+                                        Ver Detalles
+                                    </a>
+                                    <a href="#" class="car-button secondary">
+                                        <i class="fas fa-file-invoice-dollar"></i>
+                                        Cotizar
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="car-card">
+                            <div class="car-badge">Económico</div>
+                            <div class="car-image">
+                                <img src="img/toyota-corolla.jpg" alt="Toyota Corolla">
+                            </div>
+                            <div class="car-info">
+                                <h3>Toyota Corolla SE</h3>
+                                <div class="car-specs">
+                                    <span>
+                                        <i class="fas fa-calendar"></i>
+                                        2024
+                                    </span>
+                                    <span>
+                                        <i class="fas fa-gas-pump"></i>
+                                        Gasolina
+                                    </span>
+                                    <span>
+                                        <i class="fas fa-cog"></i>
+                                        Automático
+                                    </span>
+                                </div>
+                                <div class="car-features">
+                                    <span><i class="fas fa-tachometer-alt"></i> 180 km/h</span>
+                                    <span><i class="fas fa-gas-pump"></i> 6.0L/100km</span>
+                                </div>
+                                <div class="car-price">$22,800</div>
+                                <div class="car-actions">
+                                    <a href="#" class="car-button primary">
+                                        <i class="fas fa-search"></i>
+                                        Ver Detalles
+                                    </a>
+                                    <a href="#" class="car-button secondary">
+                                        <i class="fas fa-file-invoice-dollar"></i>
+                                        Cotizar
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="category-section" id="honda" data-category="honda">
+                    <div class="category-header">
+                        <div class="category-brand">
+                            <div class="brand-logo">
+                                <i class="fas fa-cog"></i>
+                            </div>
+                            <div class="brand-info">
+                                <h2 class="brand-title">Honda</h2>
+                                <p class="brand-description">Calidad japonesa y durabilidad</p>
+                            </div>
+                        </div>
+                        <span class="car-count">3 vehículos disponibles</span>
+                    </div>
+                    
+                    <div class="cars-grid">
+                        <div class="car-card">
+                            <div class="car-badge">Deportivo</div>
+                            <div class="car-image">
+                                <img src="img/honda-civic.jpg" alt="Honda Civic">
+                            </div>
+                            <div class="car-info">
+                                <h3>Honda Civic Touring</h3>
+                                <div class="car-specs">
+                                    <span>
+                                        <i class="fas fa-calendar"></i>
+                                        2024
+                                    </span>
+                                    <span>
+                                        <i class="fas fa-gas-pump"></i>
+                                        Gasolina
+                                    </span>
+                                    <span>
+                                        <i class="fas fa-cog"></i>
+                                        Automático
+                                    </span>
+                                </div>
+                                <div class="car-features">
+                                    <span><i class="fas fa-tachometer-alt"></i> 200 km/h</span>
+                                    <span><i class="fas fa-gas-pump"></i> 6.5L/100km</span>
+                                </div>
+                                <div class="car-price">$24,500</div>
+                                <div class="car-actions">
+                                    <a href="#" class="car-button primary">
+                                        <i class="fas fa-search"></i>
+                                        Ver Detalles
+                                    </a>
+                                    <a href="#" class="car-button secondary">
+                                        <i class="fas fa-file-invoice-dollar"></i>
+                                        Cotizar
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="car-card">
+                            <div class="car-badge">SUV Híbrido</div>
+                            <div class="car-image">
+                                <img src="img/honda-crv.jpg" alt="Honda CR-V">
+                            </div>
+                            <div class="car-info">
+                                <h3>Honda CR-V Hybrid</h3>
+                                <div class="car-specs">
+                                    <span>
+                                        <i class="fas fa-calendar"></i>
+                                        2024
+                                    </span>
+                                    <span>
+                                        <i class="fas fa-bolt"></i>
+                                        Híbrido
+                                    </span>
+                                    <span>
+                                        <i class="fas fa-cog"></i>
+                                        Automático
+                                    </span>
+                                </div>
+                                <div class="car-features">
+                                    <span><i class="fas fa-tachometer-alt"></i> 180 km/h</span>
+                                    <span><i class="fas fa-gas-pump"></i> 5.5L/100km</span>
+                                </div>
+                                <div class="car-price">$31,200</div>
+                                <div class="car-actions">
+                                    <a href="#" class="car-button primary">
+                                        <i class="fas fa-search"></i>
+                                        Ver Detalles
+                                    </a>
+                                    <a href="#" class="car-button secondary">
+                                        <i class="fas fa-file-invoice-dollar"></i>
+                                        Cotizar
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="car-card">
+                            <div class="car-badge">Sedán</div>
+                            <div class="car-image">
+                                <img src="img/honda-accord.jpg" alt="Honda Accord">
+                            </div>
+                            <div class="car-info">
+                                <h3>Honda Accord Hybrid</h3>
+                                <div class="car-specs">
+                                    <span>
+                                        <i class="fas fa-calendar"></i>
+                                        2024
+                                    </span>
+                                    <span>
+                                        <i class="fas fa-bolt"></i>
+                                        Híbrido
+                                    </span>
+                                    <span>
+                                        <i class="fas fa-cog"></i>
+                                        Automático
+                                    </span>
+                                </div>
+                                <div class="car-features">
+                                    <span><i class="fas fa-tachometer-alt"></i> 190 km/h</span>
+                                    <span><i class="fas fa-gas-pump"></i> 4.8L/100km</span>
+                                </div>
+                                <div class="car-price">$29,800</div>
+                                <div class="car-actions">
+                                    <a href="#" class="car-button primary">
+                                        <i class="fas fa-search"></i>
+                                        Ver Detalles
+                                    </a>
+                                    <a href="#" class="car-button secondary">
+                                        <i class="fas fa-file-invoice-dollar"></i>
+                                        Cotizar
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-section animate-fade-in-up">
+                    <h3>Información de Contacto</h3>
+                    <p>
+                        <i class="fas fa-map-marker-alt"></i>
+                        El Alto - La Paz - Bolivia
+                    </p>
+                    <p>
+                        <i class="fas fa-phone"></i>
+                        +591 69803449
+                    </p>
+                    <p>
+                        <i class="fas fa-envelope"></i>
+                        info@carfast.com
+                    </p>
+                    <p>
+                        <i class="fas fa-clock"></i>
+                        Lun - Vie: 9:00 - 19:00
+                    </p>
+                </div>
+                <div class="footer-section animate-fade-in-up">
+                    <h3>Enlaces Rápidos</h3>
+                    <a href="index.html">Inicio</a>
+                    <a href="index.html#featured">Vehículos Destacados</a>
+                    <a href="categorias.html">Categorías</a>
+                    <a href="index.html#contact">Contacto</a>
+                    <a href="#">Financiamiento</a>
+                    <a href="#">Servicio Técnico</a>
+                </div>
+                <div class="footer-section animate-fade-in-up">
+                    <h3>Marcas</h3>
+                    <a href="categorias.html#bmw">BMW</a>
+                    <a href="categorias.html#mercedes">Mercedes-Benz</a>
+                    <a href="categorias.html#audi">Audi</a>
+                    <a href="categorias.html#toyota">Toyota</a>
+                    <a href="categorias.html#honda">Honda</a>
+                    <a href="categorias.html">Ver Todas</a>
+                </div>
+                <div class="footer-section animate-fade-in-up">
+                    <h3>Síguenos</h3>
+                    <p>Mantente conectado con nosotros en redes sociales</p>
+                    <div class="social-icons">
+                        <a href="#" title="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" title="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" title="TikTok">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Car Fast. Todos los derechos reservados. | 
+                   <a href="#">Política de Privacidad</a> | 
+                   <a href="#">Términos y Condiciones</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Iconos de Redes Sociales Flotantes -->
+    <div class="social-floating">
+        <a href="https://wa.me/+59169803449" class="social-icon whatsapp" target="_blank" data-tooltip="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="https://facebook.com/carfast" class="social-icon facebook" target="_blank" data-tooltip="Facebook">
+            <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https://tiktok.com/@carfast" class="social-icon tiktok" target="_blank" data-tooltip="TikTok">
+            <i class="fab fa-tiktok"></i>
+        </a>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/header.js"></script>
+    <script src="js/categories.js"></script>
+</body>
+</html>
